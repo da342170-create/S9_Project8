@@ -1,0 +1,96 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ---------------- WELCOME PAGE ---------------- */
+.welcome-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-text {
+  font-size: 6rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 6px;
+  margin-bottom: 30px;
+}
+
+.welcome-btn {
+  text-decoration: none;
+  padding: 14px 40px;
+  border-radius: 40px;
+  background: white;
+  color: #4c1d95;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.welcome-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- WEATHER PAGE ---------------- */
+.weather-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f9d423, #ff4e50);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.back-link {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+
+.weather-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.city-input {
+  padding: 14px 20px;
+  border-radius: 30px;
+  border: none;
+  margin-bottom: 15px;
+  width: 260px;
+}
+
+.glass-btn {
+  padding: 14px 40px;
+  border-radius: 30px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.info {
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.error {
+  color: red;
+  margin-top: 15px;
+}
